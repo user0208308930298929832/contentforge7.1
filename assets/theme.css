@@ -1,0 +1,14 @@
+:root{--txt:#111;--muted:#6b7280;--bg:#ffffff;--panel:#f6f7fb;--primary:#0a84ff}
+html,body,.stApp{background:var(--bg)!important;color:var(--txt)!important}
+.block-container{max-width:1120px}
+div[data-testid="stSidebar"]{background:#fff;border-right:1px solid #eee}
+.stTextInput>div>div>input,.stTextArea textarea,.stSelectbox>div>div>input,.stNumberInput input,.stDateInput input,.stTimeInput input{background:#f8f9fb!important;color:#111!important;border:1px solid #e5e7eb!important;border-radius:10px!important}
+.stButton>button{border-radius:12px;border:1px solid #e5e7eb;background:#fff}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px;margin:10px 0}
+.badge{display:inline-block;background:#eef2ff;border:1px solid #c7d2fe;color:#111;padding:2px 8px;border-radius:999px;font-size:.82rem}
+.badge.reco{background:#dbeafe;border-color:#93c5fd}
+.kpi{background:#f8fafc;border:1px solid #eef2f7;border-radius:12px;padding:14px;text-align:center}
+.kpi h2{margin:0}
+.small{color:var(--muted);font-size:.9rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
